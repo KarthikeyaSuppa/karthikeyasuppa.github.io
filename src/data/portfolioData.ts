@@ -39,6 +39,7 @@ export interface GringottsScene {
 }
 
 export type FiniScene = GringottsScene;
+export type LwmsScene = GringottsScene;
 
 export interface RepoItem {
   id: string;
@@ -142,7 +143,7 @@ export const ARCS: ArcNode[] = [
       'Separate DTOs, transactional service boundaries, and repository contracts so authentication and ledger logic stay testable with JUnit & Mockito.',
     links: [
       { label: 'Gringotts Digital Banking', meta: 'Private · 4 sanitized UI scenes', targetSection: 'gringotts' },
-      { label: 'LWMS (SwiftStore)', meta: 'Public · 6-role RBAC', targetSection: 'archive' },
+      { label: 'LWMS (SwiftStore)', meta: 'Public · 6 live UI scenes & 14 in repo', targetSection: 'lwms' },
     ],
     stack: ['Java 21', 'Spring Boot 4', 'Spring Security', 'HS256 JWT', 'JPA / MySQL', 'JUnit & Mockito'],
     jumpLabel: 'Jump to Gringotts Cut',
@@ -376,6 +377,87 @@ export const FINI_SCENES: FiniScene[] = [
       { label: 'Protection', value: 'Separate vault password' },
       { label: 'Storage', value: 'Local encrypted database' },
       { label: 'Scope', value: 'Zero external sync' },
+    ],
+  },
+];
+
+export const LWMS_SCENES: LwmsScene[] = [
+  {
+    id: 'login',
+    label: 'Login',
+    title: 'SwiftStore Authentication Portal',
+    caption: 'Spring Security form-login gateway with BCrypt hashing, role-scoped redirects, and illustrated parcel-logistics theming.',
+    image: '/images/lwms-login.png',
+    alt: 'LWMS SwiftStore login page showing parcel and luggage illustration behind a white sign-in card',
+    facts: [
+      { label: 'Security', value: 'Spring Security + BCrypt' },
+      { label: 'Roles Seeded', value: '6 RBAC roles' },
+      { label: 'Demo Seed', value: 'admin123 / manager123' },
+    ],
+  },
+  {
+    id: 'dashboard',
+    label: 'Operations Hub',
+    title: 'Warehouse Operations Dashboard',
+    caption: 'Role-aware command hub linking Inventory, Shipments, Equipment, Locations, Categories, and Suppliers modules.',
+    image: '/images/lwms-dashboard.png',
+    alt: 'LWMS Cardboard Co. warehouse operations dashboard with six module cards',
+    facts: [
+      { label: 'Modules', value: '6 Ops + 2 Maintenance' },
+      { label: 'Architecture', value: '10 REST controllers' },
+      { label: 'Layering', value: '26 DTOs · 11 Services' },
+    ],
+  },
+  {
+    id: 'reports',
+    label: 'Reports & KPIs',
+    title: 'Operational Reports & Analytics',
+    caption: 'Aggregates seeded warehouse data into live KPIs (8 SKUs, 6 shipments, 6 equipment assets, $38,979 inventory value) and status donut distribution.',
+    image: '/images/lwms-reports.png',
+    alt: 'LWMS reports and analytics screen displaying KPI cards and a 38 percent low-stock donut chart',
+    facts: [
+      { label: 'Seeded Value', value: '$38,979 (synthetic)' },
+      { label: 'Low Stock Alert', value: '38% (3 of 8 SKUs)' },
+      { label: 'Access', value: 'Admin · Manager · Controller' },
+    ],
+  },
+  {
+    id: 'inventory',
+    label: 'Inventory',
+    title: 'Product Inventory CRUD Table',
+    caption: 'Live searchable table backed by Spring Data JPA displaying stock levels, min/max thresholds, unit prices, and optimal vs. low-stock badges.',
+    image: '/images/lwms-inventory.png',
+    alt: 'LWMS product inventory table populated with industrial sensor, PLC module, and packaging SKUs',
+    facts: [
+      { label: 'Live Rows', value: '8 synthetic SKUs' },
+      { label: 'Status Logic', value: 'Optimal vs. Low Stock' },
+      { label: 'Persistence', value: 'JPA / MySQL 8+' },
+    ],
+  },
+  {
+    id: 'shipments',
+    label: 'Shipments',
+    title: 'Inbound & Outbound Shipments',
+    caption: 'Tracks shipment numbers, direction (Inbound/Outbound), suppliers, origins, destinations, statuses, and delivery timestamps.',
+    image: '/images/lwms-shipments.png',
+    alt: 'LWMS shipments table listing inbound and outbound freight records',
+    facts: [
+      { label: 'Live Rows', value: '6 shipments' },
+      { label: 'Statuses', value: 'Planned · Transit · Delivered' },
+      { label: 'Suppliers', value: '4 linked vendors' },
+    ],
+  },
+  {
+    id: 'categories',
+    label: 'Categories',
+    title: 'Category Taxonomy Manager',
+    caption: 'Clean CRUD interface managing warehouse item classifications with codes, descriptions, and instant edit modals.',
+    image: '/images/lwms-categories.png',
+    alt: 'LWMS category management screen showing five warehouse categories',
+    facts: [
+      { label: 'Live Rows', value: '5 categories' },
+      { label: 'API', value: 'GET/POST/PATCH/DELETE' },
+      { label: 'UI Layer', value: 'Thymeleaf + Fetch JS' },
     ],
   },
 ];

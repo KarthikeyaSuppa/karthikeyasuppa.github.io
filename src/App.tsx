@@ -6,6 +6,7 @@ import { QuillnightCut } from './components/QuillnightCut';
 import { GringottsCut } from './components/GringottsCut';
 import { MilkyShellCut } from './components/MilkyShellCut';
 import { FiniCut } from './components/FiniCut';
+import { LwmsCut } from './components/LwmsCut';
 import { ArchiveSection } from './components/ArchiveSection';
 import { CredentialsSection } from './components/CredentialsSection';
 import { ClosingCut } from './components/ClosingCut';
@@ -23,6 +24,7 @@ export default function App() {
         <GringottsCut />
         <MilkyShellCut />
         <FiniCut />
+        <LwmsCut />
         <ArchiveSection />
         <CredentialsSection />
       </main>

@@ -51,6 +51,12 @@
   --fini-accent: #52d394;
   --fini-muted: #b8d3c9;
 
+  --kraft-bg-canvas: #211910;
+  --kraft-bg-surface: #302418;
+  --kraft-border: #5a442d;
+  --kraft-accent: #e0b47a;
+  --kraft-muted: #d6c3a8;
+
   --accent-director: var(--prim-vermilion-600);
   --accent-director-dark: var(--prim-vermilion-700);
   --accent-director-tint: var(--prim-vermilion-100);
