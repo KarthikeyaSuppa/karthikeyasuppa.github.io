@@ -45,6 +45,12 @@
   --copper-accent: var(--prim-copper-300);
   --copper-border: var(--prim-copper-700);
 
+  --fini-bg-canvas: #0d1815;
+  --fini-bg-surface: #142420;
+  --fini-border: #254039;
+  --fini-accent: #52d394;
+  --fini-muted: #b8d3c9;
+
   --accent-director: var(--prim-vermilion-600);
   --accent-director-dark: var(--prim-vermilion-700);
   --accent-director-tint: var(--prim-vermilion-100);

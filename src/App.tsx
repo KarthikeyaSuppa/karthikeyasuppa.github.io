@@ -5,6 +5,7 @@ import { ExperienceSpread } from './components/ExperienceSpread';
 import { QuillnightCut } from './components/QuillnightCut';
 import { GringottsCut } from './components/GringottsCut';
 import { MilkyShellCut } from './components/MilkyShellCut';
+import { FiniCut } from './components/FiniCut';
 import { ArchiveSection } from './components/ArchiveSection';
 import { CredentialsSection } from './components/CredentialsSection';
 import { ClosingCut } from './components/ClosingCut';
@@ -21,6 +22,7 @@ export default function App() {
         <QuillnightCut />
         <GringottsCut />
         <MilkyShellCut />
+        <FiniCut />
         <ArchiveSection />
         <CredentialsSection />
       </main>

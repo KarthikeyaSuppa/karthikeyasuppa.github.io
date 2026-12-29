@@ -69,7 +69,8 @@ select {
 }
 
 .ink-surface :focus-visible,
-.copper-surface :focus-visible {
+.copper-surface :focus-visible,
+.forest-surface :focus-visible {
   outline-color: var(--accent-keyframe);
 }
 
@@ -1167,6 +1168,165 @@ footer[id],
   }
   .filmstrip-thumbs {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Fini Forest-Slate Chapter (Product Concept & AI-Assisted Prototype) */
+.forest-surface {
+  background: var(--fini-bg-canvas);
+  color: var(--static-white);
+}
+
+.fini-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 310px);
+  gap: 56px;
+  align-items: center;
+}
+
+.fini-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.fini-sub {
+  margin: 0;
+  color: var(--fini-muted);
+  max-width: 60ch;
+  font-size: 1.02rem;
+}
+
+.fini-disclosure {
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--fini-bg-surface);
+  border: 1px solid var(--fini-border);
+  border-radius: var(--radius-xs);
+  color: var(--fini-muted);
+  font-size: 0.88rem;
+  line-height: 1.48;
+  max-width: 60ch;
+}
+
+.fini-disclosure strong {
+  color: var(--fini-accent);
+}
+
+.fini-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fini-tab {
+  min-height: 38px;
+  padding: 7px 14px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--fini-border);
+  background: var(--fini-bg-surface);
+  color: var(--fini-muted);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.fini-tab.active {
+  background: var(--fini-accent);
+  border-color: var(--fini-accent);
+  color: var(--fini-bg-canvas);
+  font-weight: 700;
+}
+
+.fini-info-card {
+  background: var(--fini-bg-surface);
+  border: 1px solid var(--fini-border);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fini-info-card p {
+  margin: 0;
+  color: var(--fini-muted);
+  font-size: 0.94rem;
+}
+
+.fini-kv {
+  border-top-color: var(--fini-border);
+}
+
+.fini-kv-key {
+  color: var(--fini-muted);
+}
+
+.tag-fini {
+  background: var(--fini-bg-surface);
+  color: var(--fini-accent);
+  border-color: var(--fini-border);
+}
+
+.fini-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.btn-fini {
+  background: var(--fini-accent);
+  color: var(--fini-bg-canvas);
+}
+
+.btn-fini:hover {
+  background: #6de0a8;
+}
+
+.fini-icon-btn {
+  border-color: var(--fini-border);
+  background: var(--fini-bg-surface);
+}
+
+.fini-icon-btn:hover {
+  border-color: var(--fini-accent);
+  color: var(--fini-accent);
+}
+
+.fini-phone-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.fini-phone-frame {
+  width: 100%;
+  max-width: 288px;
+  aspect-ratio: 1272 / 2800;
+  border: 2px solid var(--fini-accent);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--fini-bg-surface);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.38);
+}
+
+.fini-phone-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .fini-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .fini-phone-frame {
+    max-width: 256px;
   }
 }
 

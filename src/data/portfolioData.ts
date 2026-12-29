@@ -38,6 +38,8 @@ export interface GringottsScene {
   facts: { label: string; value: string }[];
 }
 
+export type FiniScene = GringottsScene;
+
 export interface RepoItem {
   id: string;
   title: string;
@@ -108,7 +110,7 @@ export const ARCS: ArcNode[] = [
     shortTitle: 'Local-First AI',
     meta: 'Quillnight · MilkyShell',
     fullTitle: 'Local-First AI Workspaces',
-    badge: 'Active Arc · 2 Flagships',
+    badge: 'Active Arc · 3 Projects',
     summary:
       'Offline-capable tools where data stays on the user machine, pairing hybrid FTS5/vector search, encrypted bundles, and explicit human diff review before AI edits apply.',
     decision:
@@ -116,6 +118,7 @@ export const ARCS: ArcNode[] = [
     links: [
       { label: 'Quillnight (viewquill)', meta: 'Public flagship', targetSection: 'quillnight' },
       { label: 'MilkyShell (v3.1.1)', meta: 'Private · sanitized architecture preview', targetSection: 'milkyshell' },
+      { label: 'Fini (Product Prototype)', meta: 'AI-assisted concept · 5 blurred scenes', targetSection: 'fini' },
     ],
     stack: ['React 19', 'TypeScript', 'FastAPI', 'SQLite FTS5', 'Tauri v2', 'Rust', 'Ollama'],
     jumpLabel: 'Jump to Quillnight Cut',
@@ -309,6 +312,74 @@ export const GRINGOTTS_SCENES: GringottsScene[] = [
   },
 ];
 
+export const FINI_SCENES: FiniScene[] = [
+  {
+    id: 'hub',
+    label: 'Game Hub',
+    title: 'Walkable 2D Finance Hub',
+    caption: 'Turns everyday money tracking into a tactile station room—walk to Add, Fini AI, History, Vault, or Settings with a virtual joystick and quick bottom dock.',
+    image: '/images/fini-home.jpg',
+    alt: 'Fini app walkable 2D hub screen with Stations for Add, Fini AI, History, Vault, and Settings, with net balance blurred',
+    facts: [
+      { label: 'Concept', value: 'Game-like station navigation' },
+      { label: 'Privacy', value: 'Net balance redacted' },
+      { label: 'Role', value: 'Product direction & AI prototype' },
+    ],
+  },
+  {
+    id: 'chat',
+    label: 'AI Assistant',
+    title: 'Local-Only Conversational UX',
+    caption: 'Natural-language chat prompt interface for spending questions, budgets, subscriptions, and incomplete-transaction review with zero cloud inference.',
+    image: '/images/fini-chat.jpg',
+    alt: 'Fini AI on-device chat screen with quick prompt pills for monthly spending, budgets, and subscriptions',
+    facts: [
+      { label: 'Mode', value: 'On-device · no cloud API' },
+      { label: 'Quick Actions', value: 'Budgets · Subscriptions · Review' },
+      { label: 'Data Boundary', value: 'Stays on phone' },
+    ],
+  },
+  {
+    id: 'transactions',
+    label: 'SMS Queue',
+    title: 'Auto-Parsed Review Queue',
+    caption: 'Filterable transaction ledger surfacing incomplete entries so users verify categories and descriptions before trusting analytics.',
+    image: '/images/fini-transactions.jpg',
+    alt: 'Fini transactions review queue with All, Debits, Credits, and Unverified filters and redacted bank details and amounts',
+    facts: [
+      { label: 'Filters', value: 'All · Debits · Credits · Unverified' },
+      { label: 'Workflow', value: 'Human-in-the-loop review' },
+      { label: 'Privacy', value: 'Bank IDs & amounts blurred' },
+    ],
+  },
+  {
+    id: 'analytics',
+    label: 'Analytics',
+    title: 'Monthly Snapshot & Insights',
+    caption: 'Surfaces net position, weekly pacing, savings streaks, and plain-language insight cards across Today, Week, Month, and 3-Month windows.',
+    image: '/images/fini-analytics.jpg',
+    alt: 'Fini analytics overview screen with redacted net capital, income, expenses, and weekly spend values',
+    facts: [
+      { label: 'Views', value: 'Overview · Charts · Reports' },
+      { label: 'Windows', value: 'Today to Financial Year' },
+      { label: 'Privacy', value: 'All rupee totals blurred' },
+    ],
+  },
+  {
+    id: 'vault',
+    label: 'Vault',
+    title: 'Encrypted Local Credential Vault',
+    caption: 'Dedicated vault locked behind its own password separate from the app PIN, keeping sensitive credentials and notes inside the device boundary.',
+    image: '/images/fini-vault.jpg',
+    alt: 'Fini encrypted password vault setup screen explaining separate vault password protection',
+    facts: [
+      { label: 'Protection', value: 'Separate vault password' },
+      { label: 'Storage', value: 'Local encrypted database' },
+      { label: 'Scope', value: 'Zero external sync' },
+    ],
+  },
+];
+
 export const MILKYSHELL_LAYERS: ArchitectureLayer[] = [
   {
     id: 'overlay',
@@ -411,6 +482,18 @@ export const REPOS: RepoItem[] = [
     kindLabel: 'Pinned · Local-First',
     summary: 'Offline-first AI writing & storyboarding studio with FTS5 + sqlite-vec retrieval, diff review, and AES-256-GCM bundles.',
     stack: ['React 19', 'FastAPI', 'SQLite FTS5'],
+    license: 'All Rights Reserved',
+  },
+  {
+    id: 'fini-row',
+    title: 'Fini (Product Prototype)',
+    repoName: 'fini',
+    url: 'https://github.com/KarthikeyaSuppa/fini',
+    category: 'ai',
+    spotlight: false,
+    kindLabel: 'AI-Assisted Prototype',
+    summary: 'Local-only personal finance app concept for India featuring a walkable 2D hub, SMS review UX, on-device chat, and encrypted vault (product direction & AI-guided prototyping).',
+    stack: ['Product Design', 'AI-Assisted', 'Local-Only UX'],
     license: 'All Rights Reserved',
   },
   {
