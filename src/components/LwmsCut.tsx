@@ -92,7 +92,7 @@ export function LwmsCut() {
                 rel="noopener noreferrer"
                 className="btn btn-kraft"
               >
-                <span>View Repo &amp; 14 Screens</span>
+                <span>View Repo &amp; 23 Screens</span>
                 <ExternalLink size={15} aria-hidden="true" />
               </a>
               <div className="scene-nav-arrows">
